@@ -11,7 +11,8 @@ A simple and scalable **Python Selenium Automation Framework** using:
 This project is created to automate the website:  
 👉 https://automation.credence.in/login
 
----
+[Sample Allure Report Screenshot — will be a PNG file you upload]
+
 
 ## 🗂 Project Structure
 
